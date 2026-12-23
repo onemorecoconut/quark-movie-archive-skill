@@ -1,0 +1,4 @@
+interface:
+  display_name: "夸克电影归档"
+  short_description: "核验夸克分享中的正片和字幕，按需转存、按导演或编剧归档并查缺补漏"
+  default_prompt: "使用 $quark-movie-archive 帮我找指定影片的夸克链接，先核对正片和字幕，等我说保存再转存。"
